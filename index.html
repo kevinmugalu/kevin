@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>J'z Haute Collection</title>
+    <link rel="stylesheet" href="./style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Lora:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha512-..." crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+<body>
+
+    
+    <header>
+        <div class="nav-container">
+            <div class="logo">J'z <span>Haute Collection</span></div>
+            <nav>
+                <ul>
+                    <li><a href="">Home</a></li>
+                    <li><a href="">Collections</a></li>
+                    <li><a href="">About</a></li>
+                    <li><a href="">Shop</a></li>
+                    <li><a href="">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    
+    <section class="hero">
+        <div class="hero-content">
+            <h1>J'z Haute Collection</h1>
+            <p>Elevating elegance with timeless couture and modern sophistication. Discover luxury redefined.</p>
+            <a href="" class="btn">Explore Collection</a>
+        </div>
+    </section>
+
+    
+    <section class="collections">
+        <h2 class="section-title">Our Collections</h2>
+        <p class="section-subtitle">Curated with passion, designed for the discerning. Each piece tells a story of craftsmanship and grace.</p>
+        
+        <div class="collection-grid">
+            <div class="collection-item">
+                <img src="./hermes.jpg" alt="handbag">
+                <div class="collection-overlay">
+                    <h3>Hermes Birkin</h3>
+                    <p>Glamour for the grandest occasions</p>
+                </div>
+            </div>
+            
+            <div class="collection-item">
+                <img src="./dior.jpg" alt="crossbag">
+                <div class="collection-overlay">
+                    <h3>Matte Dior</h3>
+                    <p>Effortless elegance for every moment</p>
+                </div>
+            </div>
+            
+            <div class="collection-item">
+                <img src="./shoulderbag.jpg" alt="shoulderbag">
+                <div class="collection-overlay">
+                    <h3>Shoulderbag</h3>
+                    <p>Dreams woven into timeless gowns</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section class="about">
+        <div class="about-content">
+            <h2>About J'z Haute Collection</h2>
+            <p>Founded with a vision to blend heritage craftsmanship with contemporary aesthetics, J'z Haute Collection represents the pinnacle of luxury fashion.</p>
+            <p>Each bag is a masterpiece, meticulously crafted using the finest fabrics sourced from around the world. Our atelier in the heart of fashion's capital brings together artisans who have dedicated their lives to the art of couture.</p>
+            <p>From red carpet gowns to everyday luxury, we believe that true elegance lies in the details — and in the confidence of the woman who wears it.</p>
+            <a href="" class="btn">Our Story</a>
+        </div>
+    </section>
+
+    
+    <footer>
+        <div class="footer-content">
+            <div class="footer-col">
+                <h3>J'z Haute Collection</h3>
+                <p>Luxury couture for the modern muse. Timeless elegance, redefined.</p>
+            </div>
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="">New Arrivals</a></li>
+                    <li><a href="">Best Sellers</a></li>
+                    <li><a href="">Sale</a></li>
+                    <li><a href="">Lookbook</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Customer Care</h3>
+                <ul>
+                    <li><a href="">Location</a></li>
+                    <li><a href=""></a>Contact Us</li>
+                    <li><a href="">About US</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Connect</h3>
+                <div class="social-links">
+                    <a href="" aria-label="Instagram"></a><i class="fa-brands fa-instagram"></i>
+                    <a href="" aria-label="Facebook"></a><i class="fa-brands fa-facebook"></i>
+                    <a href="" aria-label="Pinterest"></a><i class="fa-brands fa-pinterest"></i>
+                    <a href="" aria-label="Twitter"></a><i class="fa-brands fa-x-twitter"></i>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2025 J'z Haute Collection. All rights reserved. | Designed with passion.
+        </div>
+    </footer>
+
+    <script>
+        
+        const menuToggle = document.querySelector('.menu-toggle');
+        const navUl = document.querySelector('nav ul');
+
+        menuToggle.addEventListener('click', () => {
+            navUl.classList.toggle('active');
+        });
+
+    
+        document.querySelectorAll('nav ul li a').forEach(link => {
+            link.addEventListener('click', () => {
+                if (navUl.classList.contains('active')) {
+                    navUl.classList.remove('active');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
